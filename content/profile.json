@@ -1,0 +1,64 @@
+{
+  "contact": [
+    { "label": "Email", "href": "mailto:lidf2021@mail.sustech.edu.cn" },
+    { "label": "GitHub", "href": "https://github.com/Undefinedefity" },
+    { "label": "Bilibili", "href": "https://space.bilibili.com/85452198" },
+    { "label": "Zhihu", "href": "https://www.zhihu.com/people/li-dai-feng-38" }
+  ],
+  "zh": {
+    "name": "李岱峰",
+    "fullName": "李岱峰",
+    "role": "机器人研发工程师",
+    "hero": {
+      "kicker": "Daifeng Li",
+      "description": "在星海图做机器人研发，关注机构设计、运动控制和机器人学习。这里记录做过的机器人、研究和产品原型。",
+      "image": "hero.webp",
+      "alt": "哪吒轮足机器人样机",
+      "caption": "轮足机器人 · 南方科技大学 CLEAR Lab"
+    },
+    "skip": "跳到正文",
+    "nav": "主导航",
+    "switch": "EN",
+    "projects": "项目",
+    "viewProjects": "查看项目",
+    "about": "个人简历",
+    "media": "文章与视频",
+    "contact": "联系方式",
+    "selected": "精选项目",
+    "allProjects": "全部项目",
+    "all": "全部",
+    "filter": "按类别筛选项目",
+    "browseMedia": "浏览文章与视频",
+    "mediaDescription": "公开课、技术写作、3D 打印和校园表演。",
+    "archiveDescription": "机器人、研究、产品和写过的软件。按类别浏览，查看设计过程和演示。",
+    "portrait": "portrait.webp"
+  },
+  "en": {
+    "name": "Daifeng Li",
+    "fullName": "Daifeng Li",
+    "role": "Robotics R&D Engineer",
+    "hero": {
+      "kicker": "李岱峰",
+      "description": "I work on robotics at Galaxea, with a focus on mechanism design, motion control, and robot learning. This site collects my robots, research, and prototypes.",
+      "image": "hero.webp",
+      "alt": "A prototype Nezha wheel-legged robot",
+      "caption": "Wheel-legged robot · SUSTech CLEAR Lab"
+    },
+    "skip": "Skip to content",
+    "nav": "Main navigation",
+    "switch": "中文",
+    "projects": "Projects",
+    "viewProjects": "Explore projects",
+    "about": "Résumé",
+    "media": "Writing & videos",
+    "contact": "Contact",
+    "selected": "Selected work",
+    "allProjects": "All projects",
+    "all": "All",
+    "filter": "Filter projects by category",
+    "browseMedia": "Browse writing and videos",
+    "mediaDescription": "Course recordings, technical writing, 3D printing, and campus performances.",
+    "archiveDescription": "Robotics, research, product design, and software. Browse by category to see how they were built and tested.",
+    "portrait": "portrait.webp"
+  }
+}
