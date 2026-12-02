@@ -11,7 +11,7 @@
     "role": "机器人研发工程师",
     "hero": {
       "kicker": "Daifeng Li",
-      "description": "在星海图做机器人研发，关注机构设计、运动控制和机器人学习。这里记录做过的机器人、研究和产品原型。",
+      "description": "我做机器人运动控制和遥操作，也研究机器人如何从示范中学习。这里收录我的机器人项目、研究和产品原型。",
       "image": "hero.webp",
       "alt": "哪吒轮足机器人样机",
       "caption": "轮足机器人 · 南方科技大学 CLEAR Lab"
@@ -39,7 +39,7 @@
     "role": "Robotics R&D Engineer",
     "hero": {
       "kicker": "李岱峰",
-      "description": "I work on robotics at Galaxea, with a focus on mechanism design, motion control, and robot learning. This site collects my robots, research, and prototypes.",
+      "description": "I work on robot motion control and teleoperation, and study how robots learn from demonstrations. This site collects my robotics projects, research, and prototypes.",
       "image": "hero.webp",
       "alt": "A prototype Nezha wheel-legged robot",
       "caption": "Wheel-legged robot · SUSTech CLEAR Lab"

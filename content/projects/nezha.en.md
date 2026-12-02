@@ -3,7 +3,7 @@ title: "Nezha II: A Wheel-legged Robot"
 summary: "Mechanical design, LQR control, and hardware testing for a wheeled biped at CLEAR Lab."
 category: "robotics"
 year: 2023
-featured: 1
+featured: 2
 cover: "projects/nezha/image-1.webp"
 coverAlt: "Nezha II: A Wheel-legged Robot"
 ---

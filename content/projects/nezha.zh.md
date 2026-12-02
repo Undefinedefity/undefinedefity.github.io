@@ -3,7 +3,7 @@ title: "哪吒 II · 轮腿混合机器人"
 summary: "在 CLEAR Lab 参与双轮足机器人的机械设计、LQR 控制和实机验证。"
 category: "robotics"
 year: 2023
-featured: 1
+featured: 2
 cover: "projects/nezha/image-1.webp"
 coverAlt: "哪吒 II · 轮腿混合机器人"
 ---

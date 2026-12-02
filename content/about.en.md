@@ -5,15 +5,13 @@ summary: Daifeng Li · Robotics R&D Engineer · Shenzhen
 
 ## About
 
-I work on motion control, teleoperation, and robot system integration at Galaxea. After studying Robotics Engineering at Southern University of Science and Technology (SUSTech), I joined Prof. Wei Zhang’s [CLEAR Lab](https://github.com/clearlab-sustech) for my master’s degree. My research covered legged robot design and control, and multimodal diffusion policies for visuomotor control.
+I studied Robotics Engineering at Southern University of Science and Technology (SUSTech) and joined Prof. Wei Zhang’s [CLEAR Lab](https://github.com/clearlab-sustech) for my master’s degree. My research covered legged robot design and control, and multimodal diffusion policies for visuomotor control.
 
 ## Experience
 
 ### Galaxea · Robotics R&D Engineer
 
-June 2026–present, Shenzhen. I joined the team as an intern in March 2026.
-
-I work on arm teleoperation, motion control, and dual-arm system integration. Public software and documentation include the [A1Z arm SDK](https://github.com/userguide-galaxea/galaxea_a1z), [A1Z-T desktop teleoperation software](https://github.com/userguide-galaxea/a1z-t), and [OpenA1Z-T](https://github.com/userguide-galaxea/OpenA1Z-T).
+June 2026–present, Shenzhen. I work on robot motion control, teleoperation, and system integration.
 
 ### Shenzhen Yidian Xingchen Technology · Co-founder and supervisor
 
@@ -25,20 +23,20 @@ I helped build a youth STEM education team. I worked on market research, curricu
 
 July–December 2023, Shenzhen.
 
-I explored applications of multimodal models on mobile devices, including device–cloud collaboration and alignment of audio and video models with large language models.
+I evaluated open-source multimodal models for on-device and device–cloud deployment, contributed to aligning audio and video models with large language models, and helped run user experience experiments.
 
 ### Carnegie Mellon University Biorobotics Lab · Mechanical engineering intern
 
 September–December 2019, Pittsburgh.
 
-I designed and fabricated a snake robot tail that carries signals and power and designed a stereo-vision head with thermal management. I also fabricated carbon-fiber shins for a hexapod using bladder molding, integrated a contact force sensor, and reduced the shin mass by about 70% compared with the previous version.
+I designed and fabricated a snake robot tail that carries signals and power. I also designed its stereo-vision head and assessed heat dissipation in SOLIDWORKS. For a hexapod, I fabricated carbon-fiber shins using bladder molding, integrated a contact force sensor, and reduced the shin mass by about 70% compared with the previous version.
 
 ![Snake robot design and hardware](experience/cmu-snake.webp)
 ![Hexapod carbon-fiber construction](experience/cmu-hexapod.webp)
 
 ## Education
 
-- **SUSTech · M.S., Intelligent Manufacturing and Robotics (2021–2025).** CLEAR Lab. Focus on legged robotics and robot learning. Coursework included autonomous navigation, advanced AI, robot control, and numerical analysis.
+- **SUSTech · Master’s degree, Intelligent Manufacturing and Robotics.** CLEAR Lab. Focus on legged robotics and robot learning. Coursework included autonomous navigation, advanced AI, robot control, and numerical analysis.
 - **SUSTech · B.Eng., Robotics Engineering (2017–2021).** GPA 3.81, ranked 4th of 45. Coursework included CAD, control and estimation, machine design, embedded systems, and soft robotics.
 
 ## Projects
@@ -63,6 +61,9 @@ I designed and fabricated a snake robot tail that carries signals and power and 
 
 National second prize in the Challenge Cup (2023), special prize in the Guangdong Challenge Cup (2023), third prize in the World Robot Contest’s creative robotics event (2023), [champion in Innovative Robotic Fish Development at the International Underwater Robot Competition](https://mee.sustech.edu.cn/xinwendongtai/1172.html) (2020), and SUSTech Outstanding Graduate (2021).
 
-I use C/C++, Python, ROS, Linux, MATLAB, LaTeX, SolidWorks, Fusion 360, MSC Adams, embedded platforms, and additive manufacturing. I speak Mandarin, Sichuanese, and English, and have basic Cantonese.
+- **Robotics development** · ROS 2, CAN communication, URDF modeling, MCAP data recording and playback, and inverse dynamics.
+- **Programming and embedded systems** · C/C++, Python, MATLAB, Linux, Git, Arduino, ESP, and LaTeX.
+- **Mechanical design and simulation** · SOLIDWORKS, Fusion 360, MSC Adams, and 3D printing. SOLIDWORKS Design Associate (CSWA) certification.
+- **Languages** · Mandarin, Sichuanese, fluent English, and basic Cantonese.
 
 [Email](mailto:lidf2021@mail.sustech.edu.cn) · [GitHub](https://github.com/Undefinedefity) · [Bilibili](https://space.bilibili.com/85452198) · [Zhihu](https://www.zhihu.com/people/li-dai-feng-38)
