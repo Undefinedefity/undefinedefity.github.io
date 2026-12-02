@@ -12,10 +12,8 @@ summary: Technical writing, course materials, 3D printing, and campus performanc
 
 ## Teaching resources
 
-The Modern Control and Optimal Estimation lecture recordings are on my Bilibili profile. The engineering drawing materials are in the ME102 course archive.
-
-- [Bilibili](https://space.bilibili.com/85452198)
-- [ME102 CAD](https://github.com/Undefinedefity/ME102-CAD_TA)
+- [ME424 Modern Control and Optimal Estimation · Bilibili lecture series](https://space.bilibili.com/474380277/lists/291615?type=series)
+- [ME102 CAD and Engineering Drawing · Teaching materials](https://github.com/Undefinedefity/ME102-CAD_TA)
 
 ## Making videos
 

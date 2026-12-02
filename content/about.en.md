@@ -53,7 +53,7 @@ I designed and fabricated a snake robot tail that carries signals and power and 
 
 ## Teaching and leadership
 
-- **ME424 Modern Control and Optimal Estimation.** Recorded and published lectures, organized office hours, and received an outstanding graduate teaching assistant award.
+- **ME424 Modern Control and Optimal Estimation.** Recorded and published lectures, organized office hours, and received an outstanding graduate teaching assistant award. [Bilibili lecture series](https://space.bilibili.com/474380277/lists/291615?type=series)
 - **ME102 CAD and Engineering Drawing.** Taught SolidWorks and gears and mentored five project teams.
 - **SUSTech Emergency Rescue Team.** Vice captain. Organized first-aid training and certification with the Red Cross and supported campus events.
 - **SUSTech Wushu Team and Club.** Founding team captain. Coordinated training, campus performances, and provincial competitions.

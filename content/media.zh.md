@@ -12,10 +12,8 @@ summary: 技术写作、公开课、3D 打印与校园表演。
 
 ## 教学与资料
 
-现代控制与最优估计课程录制见 B 站主页。工程制图资料见 ME102 CAD 助教归档。
-
-- [Bilibili](https://space.bilibili.com/85452198)
-- [ME102 CAD](https://github.com/Undefinedefity/ME102-CAD_TA)
+- [ME424 现代控制与最优估计 · B 站课程合集](https://space.bilibili.com/474380277/lists/291615?type=series)
+- [ME102 CAD 与工程制图 · 助教资料归档](https://github.com/Undefinedefity/ME102-CAD_TA)
 
 ## 制作视频
 
