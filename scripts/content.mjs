@@ -35,14 +35,14 @@ function provider(raw) {
     player.searchParams.set('autoplay', '0');
     const part = url.searchParams.get('p');
     if (part && /^[1-9][0-9]*$/.test(part)) player.searchParams.set('p', part);
-    return player.href;
+    return { src: player.href, direct: true };
   }
   const id = host === 'youtu.be' ? url.pathname.split('/')[1]
     : ['www.youtube.com', 'youtube.com', 'm.youtube.com'].includes(host)
       ? url.searchParams.get('v') || url.pathname.match(/^\/(?:shorts|embed)\/([^/]+)/)?.[1] : '';
-  if (id && /^[\w-]{11}$/.test(id)) return 'https://www.youtube-nocookie.com/embed/' + id;
+  if (id && /^[\w-]{11}$/.test(id)) return { src: 'https://www.youtube-nocookie.com/embed/' + id, direct: false };
   const youku = url.pathname.match(/^\/v_show\/id_(X[\w=]+)\.html$/)?.[1];
-  if (host === 'v.youku.com' && youku) return 'https://player.youku.com/embed/' + youku;
+  if (host === 'v.youku.com' && youku) return { src: 'https://player.youku.com/embed/' + youku, direct: false };
   throw new Error('Use a Bilibili, YouTube or Youku video URL: ' + raw);
 }
 
@@ -85,11 +85,17 @@ export function renderMarkdown(markdown, { asset, link, lang }) {
           break;
         }
         case 'embed': {
-          const embed = escape(provider(item.src));
+          const player = provider(item.src);
+          const embed = escape(player.src);
           const original = escape(link(item.src));
-          content = '<div class="video-embed">' + (still ? '<img src="' + still + '" alt="" loading="lazy">' : '') +
-            '<button class="button primary" type="button" data-embed="' + embed + '" data-title="' + title + '">' +
-            strings.watch + '</button></div><a class="media-source" href="' + original + '">' + strings.original + '</a>';
+          const playerHtml = player.direct
+            ? '<iframe src="' + embed + '" title="' + title + '" loading="lazy" ' +
+              'referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'
+            : (still ? '<img src="' + still + '" alt="" loading="lazy">' : '') +
+              '<button class="button primary" type="button" data-embed="' + embed + '" data-title="' + title + '">' +
+              strings.watch + '</button>';
+          content = '<div class="video-embed">' + playerHtml + '</div><a class="media-source" href="' +
+            original + '">' + strings.original + '</a>';
           break;
         }
         default:
