@@ -4,7 +4,8 @@ summary: "骑行场景中的信息显示原型，可以实时呈现速度、里�
 category: "design"
 year: 2022
 cover: "projects/ar-glasses-for-riders/image-1.webp"
-coverAlt: "AR 骑行运动眼镜"
+coverFit: "contain"
+coverAlt: "镜片上显示实时车速与时间的红色 AR 骑行眼镜外观渲染图"
 ---
 
 ## 调研到原型
@@ -20,11 +21,10 @@ title: "AR 骑行运动眼镜 · 演示"
 poster: "projects/ar-glasses-for-riders/image-1.webp"
 ```
 
-
 ```media
 type: image
 src: projects/ar-glasses-for-riders/design.webp
-title: AR 骑行眼镜的方案记录
+title: AR 骑行眼镜光学与结构方案记录
 ```
 
 ```media

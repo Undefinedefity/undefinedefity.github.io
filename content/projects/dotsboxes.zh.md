@@ -4,7 +4,7 @@ summary: "在 Java 课程中实现点格棋，负责界面设计和完善。"
 category: "software"
 year: 2019
 cover: "projects/dotsboxes/image-1.webp"
-coverAlt: "Dots & Boxes · Java 点格棋"
+coverAlt: "Java 点格棋主菜单界面，含新游戏、读档与排行榜入口"
 ---
 
 ## 实现
@@ -16,17 +16,17 @@ coverAlt: "Dots & Boxes · Java 点格棋"
 ```media
 type: image
 src: "projects/dotsboxes/image-2.webp"
-title: "点格棋截图"
+title: "游戏设置界面：支持 3–8 行列棋盘尺寸、PVP/PVE/EVP/EVE 四种模式与双人配色选择"
 ```
 
 ```media
 type: image
 src: "projects/dotsboxes/image-3.webp"
-title: "点格棋截图"
+title: "3×3 棋局结算界面与计分板状态"
 ```
 
 ```media
 type: image
 src: "projects/dotsboxes/image-4.webp"
-title: "点格棋截图"
+title: "多格棋盘对战过程与实时得分展示"
 ```

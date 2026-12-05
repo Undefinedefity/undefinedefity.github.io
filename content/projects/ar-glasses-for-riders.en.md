@@ -4,7 +4,8 @@ summary: "A prototype that displays live riding data such as speed and distance.
 category: "design"
 year: 2022
 cover: "projects/ar-glasses-for-riders/image-1.webp"
-coverAlt: "AR Glasses for Cyclists"
+coverFit: "contain"
+coverAlt: "Rendering of red AR cycling glasses displaying live speed and time on the lens"
 ---
 
 ## From interviews to prototype
@@ -20,15 +21,14 @@ title: "AR Glasses for Cyclists demonstration"
 poster: "projects/ar-glasses-for-riders/image-1.webp"
 ```
 
-
 ```media
 type: image
 src: projects/ar-glasses-for-riders/design.webp
-title: AR cycling glasses design notes
+title: Optical and mechanical design notes for the AR cycling glasses
 ```
 
 ```media
 type: image
 src: projects/ar-glasses-for-riders/prototype.webp
-title: AR cycling glasses prototype
+title: Hardware prototype of the AR cycling glasses
 ```

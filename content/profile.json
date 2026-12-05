@@ -1,9 +1,83 @@
 {
   "contact": [
-    { "label": "Email", "href": "mailto:lidf2021@mail.sustech.edu.cn" },
+    { "label": { "zh": "邮件", "en": "Email" }, "href": "mailto:lidf2021@mail.sustech.edu.cn" },
     { "label": "GitHub", "href": "https://github.com/Undefinedefity" },
-    { "label": "Bilibili", "href": "https://space.bilibili.com/85452198" },
-    { "label": "Zhihu", "href": "https://www.zhihu.com/people/li-dai-feng-38" }
+    { "label": { "zh": "哔哩哔哩", "en": "Bilibili" }, "href": "https://space.bilibili.com/85452198" },
+    { "label": { "zh": "知乎", "en": "Zhihu" }, "href": "https://www.zhihu.com/people/li-dai-feng-38" }
+  ],
+  "openSource": [
+    {
+      "name": "galaxea_lemo",
+      "badge": { "zh": "双臂平台 LEMO", "en": "LEMO Platform" },
+      "description": {
+        "zh": "双臂平台 LEMO 软件栈：ROS 2 遥操、MCAP 采集与 G0.5 / LeRobot 推理",
+        "en": "LEMO bimanual ROS 2 stack: teleop, MCAP collection & G0.5 / LeRobot inference"
+      },
+      "href": "https://github.com/userguide-galaxea/galaxea_lemo"
+    },
+    {
+      "name": "a1z-t",
+      "badge": { "zh": "A1Z-T 遥操 SDK", "en": "A1Z-T Teleop SDK" },
+      "description": {
+        "zh": "配套遥操作设备 A1Z-T 的 SDK：单/双臂高频控制（200–205 Hz，数采 +31%）",
+        "en": "A1Z-T teleoperation device SDK: dual-arm control (200–205 Hz, +31% data eff.)"
+      },
+      "href": "https://github.com/userguide-galaxea/a1z-t"
+    },
+    {
+      "name": "OpenA1Z-T",
+      "badge": { "zh": "全开源遥操方案", "en": "Open Teleop Stack" },
+      "description": {
+        "zh": "软硬件全开源同构遥操作方案：可 3D 打印舵机主臂与 SocketCAN 通信栈",
+        "en": "Fully open-source HW & SW teleoperation: 3D-printable leader arm & SocketCAN"
+      },
+      "href": "https://github.com/userguide-galaxea/OpenA1Z-T"
+    },
+    {
+      "name": "galaxea_a1z",
+      "badge": { "zh": "机械臂 A1Z SDK", "en": "A1Z Arm SDK" },
+      "description": {
+        "zh": "机械臂 A1Z 的 SDK：Python / C++ 运动控制与底层驱动接口",
+        "en": "A1Z robotic arm SDK: Python / C++ real-time motion-control interface"
+      },
+      "href": "https://github.com/userguide-galaxea/galaxea_a1z"
+    },
+    {
+      "name": "robot_descriptions",
+      "badge": { "zh": "机器人描述文件", "en": "Robot Descriptions" },
+      "description": {
+        "zh": "机器人描述文件：多机型 URDF 模型、三相机外参与 ROS 2 实时鱼眼预览",
+        "en": "Robot description files: multi-robot URDFs, 3-camera extrinsics & ROS 2 preview"
+      },
+      "href": "https://github.com/userguide-galaxea/robot_descriptions"
+    },
+    {
+      "name": "CAD_files",
+      "badge": { "zh": "公开结构模型", "en": "Public CAD Models" },
+      "description": {
+        "zh": "公开结构模型：星海图整机 CAD 与带加强筋的 G1Z 可打印夹指模型",
+        "en": "Public structural CAD: robot assemblies & ribbed 3D-printable G1Z fingers"
+      },
+      "href": "https://github.com/userguide-galaxea/CAD_files"
+    },
+    {
+      "name": "sw2urdf-post-processing",
+      "badge": { "zh": "URDF 开源工具", "en": "URDF Open Tool" },
+      "description": {
+        "zh": "SOLIDWORKS 导出 URDF 质量/惯量回填与关节限位批处理工具",
+        "en": "Post-processing utility for SOLIDWORKS URDF inertia & joint limits"
+      },
+      "href": "https://github.com/Undefinedefity/sw2urdf-post-processing"
+    },
+    {
+      "name": "MDP3 · IEEE Access 2026",
+      "badge": { "zh": "第一作者论文", "en": "First Author" },
+      "description": {
+        "zh": "多模态三维扩散策略（14 任务 68.7%，较 DP3 +10.9 pp · DOI）",
+        "en": "Multimodal 3D Diffusion Policy (68.7% across 14 tasks, +10.9 pp · DOI)"
+      },
+      "href": "https://doi.org/10.1109/ACCESS.2026.3693095"
+    }
   ],
   "zh": {
     "name": "李岱峰",
@@ -11,11 +85,21 @@
     "role": "机器人研发工程师",
     "hero": {
       "kicker": "Daifeng Li",
-      "description": "我做机器人运动控制和遥操作，也研究机器人如何从示范中学习。这里收录我的机器人项目、研究和产品原型。",
+      "description": "现于星海图从事机器人运动控制、遥操作与系统集成，也研究面向操作的机器人示范学习。这里收录我的机器人项目、论文研究与产品原型。",
       "image": "hero.webp",
-      "alt": "哪吒轮足机器人样机",
+      "alt": "哪吒轮足机器人渲染图",
       "caption": "轮足机器人 · 南方科技大学 CLEAR Lab"
     },
+    "highlightsLabel": "核心背书",
+    "highlights": [
+      { "value": "6 个公开机器人仓", "detail": "星海图第一负责人" },
+      { "value": "IEEE Access 2026", "detail": "一作 · MDP3" },
+      { "value": "3 项发明/实用专利", "detail": "2026 机械臂与遥操作" },
+      { "value": "SUSTech & CMU", "detail": "CLEAR Lab · Biorobotics" }
+    ],
+    "openSourceTitle": "开源项目与论文直达",
+    "openSourceDescription": "星海图 6 个主力维护公开仓库、个人 URDF 工程工具与 IEEE Access 一作论文。",
+    "viewGitHub": "访问 GitHub 主页",
     "skip": "跳到正文",
     "nav": "主导航",
     "switch": "EN",
@@ -29,8 +113,8 @@
     "all": "全部",
     "filter": "按类别筛选项目",
     "browseMedia": "浏览文章与视频",
-    "mediaDescription": "公开课、技术写作、3D 打印和校园表演。",
-    "archiveDescription": "机器人、研究、产品和写过的软件。按类别浏览，查看设计过程和演示。",
+    "mediaDescription": "写作笔记、公开课、3D 打印与校园表演。",
+    "archiveDescription": "机器人、研究、产品设计和软件项目。按类别浏览，查看设计过程与演示。",
     "portrait": "portrait.webp"
   },
   "en": {
@@ -39,25 +123,35 @@
     "role": "Robotics R&D Engineer",
     "hero": {
       "kicker": "李岱峰",
-      "description": "I work on robot motion control and teleoperation, and study how robots learn from demonstrations. This site collects my robotics projects, research, and prototypes.",
+      "description": "Robotics R&D engineer at Galaxea working on robot motion control, teleoperation, and system integration, with research in robot learning from demonstrations. This site collects my robotics projects, publications, and prototypes.",
       "image": "hero.webp",
-      "alt": "A prototype Nezha wheel-legged robot",
+      "alt": "Rendering of the Nezha wheel-legged robot",
       "caption": "Wheel-legged robot · SUSTech CLEAR Lab"
     },
+    "highlightsLabel": "Key credentials",
+    "highlights": [
+      { "value": "6 Public Robotics Repos", "detail": "Primary Maintainer · Galaxea" },
+      { "value": "IEEE Access 2026", "detail": "First Author · MDP3" },
+      { "value": "3 Robotics Patents", "detail": "2026 · Arm & Teleoperation" },
+      { "value": "SUSTech & CMU", "detail": "CLEAR Lab · Biorobotics" }
+    ],
+    "openSourceTitle": "Open Source & Publications",
+    "openSourceDescription": "Six Galaxea public repositories I maintain, open-source URDF tooling, and my first-author IEEE Access paper.",
+    "viewGitHub": "GitHub profile",
     "skip": "Skip to content",
     "nav": "Main navigation",
     "switch": "中文",
     "projects": "Projects",
     "viewProjects": "Explore projects",
     "about": "Résumé",
-    "media": "Writing & videos",
+    "media": "Writing & Videos",
     "contact": "Contact",
     "selected": "Selected work",
     "allProjects": "All projects",
     "all": "All",
     "filter": "Filter projects by category",
     "browseMedia": "Browse writing and videos",
-    "mediaDescription": "Course recordings, technical writing, 3D printing, and campus performances.",
+    "mediaDescription": "Articles, course recordings, 3D printing, and campus performances.",
     "archiveDescription": "Robotics, research, product design, and software. Browse by category to see how they were built and tested.",
     "portrait": "portrait.webp"
   }

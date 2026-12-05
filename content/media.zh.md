@@ -1,9 +1,9 @@
 ---
 title: 文章与视频
-summary: 技术写作、公开课、3D 打印与校园表演。
+summary: 写作笔记、公开课、3D 打印与校园表演。
 ---
 
-## 文章
+## 写作与笔记
 
 - [杨绛名句辨伪](https://mp.weixin.qq.com/s/dZmyYv3_d5sCCqwr9aa1qg)
 - [杨绛名句辨伪（知乎版）](https://www.zhihu.com/question/510445795/answer/2698559888)
@@ -23,11 +23,7 @@ src: https://www.bilibili.com/video/BV1Di4y1L7qX
 title: 3D 打印挤牙膏辅助器
 ```
 
-```media
-type: embed
-src: https://www.bilibili.com/video/BV1e64y187Mm
-title: 3D 打印显示器竖放支架
-```
+- **3D 打印显示器竖放支架**：完整设计与制作过程视频见[显示器竖放支架项目页](/projects/screen-stander-adapter/)（[B 站原视频](https://www.bilibili.com/video/BV1e64y187Mm)）。
 
 ## 校园表演
 
@@ -40,7 +36,7 @@ title: 2023 广东高校跆拳道舞 · 南科大冠军表演
 ```media
 type: embed
 src: https://www.bilibili.com/video/BV1QD4y1t7Y2
-title: 武术表演《水龙吟》
+title: 2022 迎新晚会 · 武术表演《水龙吟》
 ```
 
 ```media
@@ -52,7 +48,7 @@ title: 太极拳与竹笛 · 南科大机械系五周年晚会
 ```media
 type: embed
 src: https://www.bilibili.com/video/BV1yV411u7dj
-title: 南科大舞蹈团《初心》
+title: 南科大舞蹈团毕业演出 · 《初心》
 ```
 
 ```media

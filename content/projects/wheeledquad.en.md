@@ -1,15 +1,23 @@
 ---
 title: "WheeledQuad: A Wheel-legged Quadruped"
-summary: "Mechanical updates, EtherCAT communication, standing, and remote driving."
+summary: "Mechanical assembly and drive protection, C++ EtherCAT low-level bus interface, and finite-state-machine standing and remote driving at CLEAR Lab."
 category: "robotics"
 year: "2022–2023"
+featured: 4
 cover: "projects/wheeledquad/image-1.webp"
-coverAlt: "WheeledQuad: A Wheel-legged Quadruped"
+coverFit: "contain"
+coverAlt: "CAD rendering of the WheeledQuad wheel-legged quadruped robot"
 ---
 
-## Mechanics and low-level control
+## Problem & Scope
 
-At CLEAR Lab I helped assemble the robot, added mechanical joint stops, and revised the housing to protect the drives. I implemented the EtherCAT interface in C++ and built state-machine controls for standing up and remote driving, tested in simulation and on hardware.
+Combining multi-DoF articulated legs with motorized wheels requires robust mechanical protection, deterministic fieldbus communication, and safe mode transitions. At CLEAR Lab, I worked on hardware hardening, low-level communication bring-up, and base state-machine control.
+
+## Mechanics & Low-Level Control
+
+- **Hardware hardening & assembly**: Assisted with full-robot electromechanical assembly, added physical joint hard stops, and thickened protective housings to shield actuator drives during test drops.
+- **C++ EtherCAT interface**: Implemented the C++ EtherCAT communication layer between the high-level controller and motor driver boards for synchronous multi-axis commands and feedback.
+- **Finite-state-machine validation**: Built an FSM organizing initialization, standing up, and wheeled remote-driving modes, verified first in simulation and then on physical hardware.
 
 ## Demonstrations and images
 
@@ -20,9 +28,8 @@ title: "WheeledQuad: A Wheel-legged Quadruped demonstration"
 poster: "projects/wheeledquad/image-1.webp"
 ```
 
-
 ```media
 type: image
 src: projects/wheeledquad/assembled.webp
-title: Wheeled quadruped hardware
+title: Standing-posture CAD model of the wheeled quadruped
 ```

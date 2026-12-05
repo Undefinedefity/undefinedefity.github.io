@@ -1,22 +1,32 @@
-# 李岱峰个人网站 · Daifeng Li
+# Daifeng Li · 李岱峰 — Robotics Portfolio & Résumé
 
-中英文机器人项目、在线简历、文章与视频。网站在构建时将 Markdown 生成静态页面，适用于 GitHub Pages。
+Bilingual (Chinese / English) personal website showcasing robotics engineering projects, research publications, online résumé, and videos — built as a zero-framework static site deployed on GitHub Pages.
 
-## 平时更新
+- **Live site (中文)**: <https://undefinedefity.github.io/>
+- **Live site (English)**: <https://undefinedefity.github.io/en/>
+- **GitHub**: <https://github.com/Undefinedefity>
 
-| 要修改的内容 | 文件 |
+## Highlights / 站点特点
+
+- **Static-first & zero runtime bloat**: Markdown + YAML front matter compiled at build time via Node.js 22 (`marked` + `yaml`), producing clean semantic HTML, `sitemap.xml`, `robots.txt`, bilingual `404.html`, `hreflang`, and Open Graph / Twitter metadata.
+- **Full ZH/EN parity**: Synchronized Chinese (`/`) and English (`/en/`) pages with language-preserving project filters and deterministic cross-language project ordering.
+- **Build-time validation**: Validates internal links, local asset paths, URL protocols, front matter schema, and cross-language metadata consistency during `npm run build`.
+
+---
+
+## Content Structure / 内容维护
+
+| Content / 修改内容 | File / 文件路径 |
 | --- | --- |
-| 首页简介、导航名称、联系方式 | `content/profile.json` |
-| 中文和英文简历 | `content/about.zh.md`、`content/about.en.md` |
-| 文章与视频 | `content/media.zh.md`、`content/media.en.md` |
-| 项目详情 | `content/projects/<slug>.zh.md`、`content/projects/<slug>.en.md` |
-| 图片、GIF、视频 | `src/assets/`，项目素材按 `projects/<slug>/` 存放 |
+| Home hero, navigation, contact links / 首页简介、导航、联系方式 | `content/profile.json` |
+| Bilingual résumé / 中英文简历 | `content/about.zh.md`, `content/about.en.md` |
+| Writing, teaching & videos / 文章、教学与视频 | `content/media.zh.md`, `content/media.en.md` |
+| Project pages / 项目详情 | `content/projects/<slug>.zh.md`, `content/projects/<slug>.en.md` |
+| Images, GIFs, MP4 videos / 图片与视频素材 | `src/assets/` (`projects/<slug>/`) |
 
-小改动可以在 GitHub 网页直接编辑文件并提交。更新进入 `main` 后，GitHub Actions 会重新构建并部署。
+## Local Development / 本地开发与预览
 
-## 新建项目并预览
-
-本地需要 Node.js 22 或更新版本。
+Requires **Node.js >= 22**.
 
 ```sh
 npm ci
@@ -25,45 +35,32 @@ npm run new:project -- my-robot en
 npm run dev
 ```
 
-打开 <http://127.0.0.1:4173/>。新项目默认是草稿，填好内容后删除 `draft: true`，页面就会出现在预览里。若暂时只有一种语言，另一语言的项目页会使用已有版本。
+Open <http://127.0.0.1:4173/>. New projects start with `draft: true`; remove it to publish.
 
-- `category` 支持 `robotics`、`research`、`design` 和 `software`。
-- `year` 可省略，也可以填 `2026` 或 `2025–2026`。
-- `featured: 1`、`featured: 2` 等决定首页展示及顺序。双语文档应使用相同序号。
-- `cover` 从 `src/assets/` 开始写路径，例如 `projects/my-robot/cover.webp`，并填写 `coverAlt`。
+### Project Front Matter / 项目字段说明
 
-## 添加媒体
+- `category`: `robotics` | `research` | `design` | `software`
+- `year` *(optional)*: `2026`, `2022–2023`, `2026–present`, or `2026–至今`
+- `featured` *(optional)*: positive integer (`1`, `2`, `3`, `4`...) controlling home page featured order (must match across ZH/EN)
+- `cover` & `coverAlt`: path relative to `src/assets/` (e.g. `projects/my-robot/cover.webp`) with a descriptive alt text
+- `coverFit` *(optional)*: `cover` *(default)* or `contain` (recommended for architecture diagrams and white-background CAD renders)
 
-普通图片和 GIF 都可以用 Markdown 语法插入。路径从 `src/assets/` 开始。
+### Media Blocks / 媒体块语法
 
-```markdown
-![机械臂样机](projects/my-robot/prototype.webp)
-![夹爪重复开合](projects/my-robot/gripper-motion.gif)
-```
+Supported `type` values inside ```` ```media ```` fenced blocks: `image`, `video` (local H.264/AAC MP4), and `embed` (Bilibili BV loads inline lazily; YouTube & Youku use click-to-load placeholders with an original-platform link).
 
-用下面的媒体块添加片段标题、封面和网页播放器。短视频可放进素材目录，建议使用 H.264/AAC 的 MP4 并控制体积。
-
-~~~~markdown
-```media
-type: video
-src: projects/my-robot/demo.mp4
-poster: projects/my-robot/prototype.webp
-title: 样机抓取演示
-```
-~~~~
-
-较长视频可用平台链接。哔哩哔哩播放器会在视频进入视野时加载，由访客点击播放。YouTube 和优酷播放器通过加载按钮打开。每个嵌入视频都保留原平台入口。
-
-~~~~markdown
+````markdown
 ```media
 type: embed
 src: https://www.bilibili.com/video/BV1he4y1F7Yk/
 title: 样机演示
 ```
-~~~~
+````
 
-`embed` 支持哔哩哔哩 BV 链接、YouTube 和优酷。链接和媒体路径会在构建时校验。添加带说明文字的图片可使用 `type: image`、`src` 和 `title`。
+## Build & Deploy / 构建与部署
 
-## 构建和部署
+```sh
+SITE_ORIGIN=https://undefinedefity.github.io npm run build
+```
 
-`npm run build` 生成 `dist/`。GitHub Pages 的发布源为 **GitHub Actions**，工作流位于 `.github/workflows/pages.yml`。GitHub Pages 项目子目录可以通过构建时的 `SITE_BASE` 设置，例如 `/personal-site/`。独立域名上线后可将该域名配置在 GitHub Pages 设置中。
+Pushing to `main` automatically builds and deploys `dist/` to GitHub Pages via `.github/workflows/pages.yml`.

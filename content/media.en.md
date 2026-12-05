@@ -1,9 +1,9 @@
 ---
 title: Writing & Videos
-summary: Technical writing, course materials, 3D printing, and campus performances.
+summary: Articles, course materials, 3D printing, and campus performances.
 ---
 
-## Writing
+## Writing & Notes
 
 - [Tracing a quote attributed to Yang Jiang (Chinese)](https://mp.weixin.qq.com/s/dZmyYv3_d5sCCqwr9aa1qg)
 - [The same quote investigation on Zhihu (Chinese)](https://www.zhihu.com/question/510445795/answer/2698559888)
@@ -23,40 +23,36 @@ src: https://www.bilibili.com/video/BV1Di4y1L7qX
 title: Designing and 3D-printing a toothpaste squeezer
 ```
 
-```media
-type: embed
-src: https://www.bilibili.com/video/BV1e64y187Mm
-title: A 3D-printed adapter for a vertical monitor
-```
+- **3D-printed vertical monitor adapter**: Watch the full design and build walkthrough on the [Vertical Monitor Stand Adapter project page](/en/projects/screen-stander-adapter/) ([original Bilibili video](https://www.bilibili.com/video/BV1e64y187Mm)).
 
 ## Campus performances
 
 ```media
 type: embed
 src: https://www.bilibili.com/video/BV1sV411P7a9
-title: SUSTech’s winning performance at the 2023 Guangdong collegiate taekwondo dance competition
+title: 2023 Guangdong Collegiate Taekwondo Dance · SUSTech Winning Performance
 ```
 
 ```media
 type: embed
 src: https://www.bilibili.com/video/BV1QD4y1t7Y2
-title: Wushu performance at the 2022 welcome gala
+title: 2022 Welcome Gala · Wushu Performance “Shui Long Yin”
 ```
 
 ```media
 type: embed
 src: https://www.bilibili.com/video/BV1up4y1677b
-title: Tai chi and bamboo flute at SUSTech’s mechanical engineering anniversary
+title: Tai Chi and Bamboo Flute · SUSTech Mechanical Engineering 5th Anniversary
 ```
 
 ```media
 type: embed
 src: https://www.bilibili.com/video/BV1yV411u7dj
-title: SUSTech Dance Troupe’s graduation showcase
+title: SUSTech Dance Troupe Graduation Showcase · “Chu Xin”
 ```
 
 ```media
 type: embed
 src: https://www.bilibili.com/video/BV17L411M7RT
-title: Taekwondo dance at the SUSTech sports-day opening ceremony
+title: SUSTech 7th Sports Day Opening Ceremony · Taekwondo Dance
 ```

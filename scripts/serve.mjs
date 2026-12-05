@@ -7,14 +7,18 @@ import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
-const output = join(root, 'dist');
-const base = process.env.SITE_BASE || '/';
+const output = resolve(root, 'dist');
+const rawBase = process.env.SITE_BASE || '/';
+if (!/^\/(?:[a-zA-Z0-9._-]+\/)*$/.test(rawBase) || rawBase.split('/').some((part) => part === '.' || part === '..')) {
+  throw new Error('SITE_BASE must be / or a prefix such as /personal-site/');
+}
+const base = rawBase;
 const port = Number(process.env.PORT || 4173);
 const mime = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
-  '.js': 'text/javascript; charset=utf-8', '.xml': 'application/xml', '.png': 'image/png',
-  '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif',
-  '.svg': 'image/svg+xml', '.mp4': 'video/mp4', '.webm': 'video/webm', '.pdf': 'application/pdf',
+  '.js': 'text/javascript; charset=utf-8', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8',
+  '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp',
+  '.gif': 'image/gif', '.svg': 'image/svg+xml', '.mp4': 'video/mp4', '.webm': 'video/webm', '.pdf': 'application/pdf',
 };
 
 const exec = promisify(execFile);
@@ -37,12 +41,29 @@ if (process.argv.includes('--watch')) {
   }
 }
 
+async function sendNotFound(res) {
+  const custom404 = join(output, '404.html');
+  try {
+    const { size } = await stat(custom404);
+    res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'Content-Length': size });
+    createReadStream(custom404).pipe(res);
+  } catch {
+    res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }).end('Page not found');
+  }
+}
+
 createServer(async (req, res) => {
   try {
     const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
-    if (!pathname.startsWith(base)) throw new Error('Wrong path prefix');
+    if (!pathname.startsWith(base)) {
+      await sendNotFound(res);
+      return;
+    }
     let file = resolve(output, pathname.slice(base.length));
-    if (!(file === output || file.startsWith(output + sep))) throw new Error('Outside preview');
+    if (!(file === output || file.startsWith(output + sep))) {
+      res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8' }).end('Forbidden');
+      return;
+    }
     if ((await stat(file)).isDirectory()) {
       if (!pathname.endsWith('/')) {
         res.writeHead(308, { Location: pathname + '/' }).end();
@@ -68,7 +89,12 @@ createServer(async (req, res) => {
     res.writeHead(200, { ...headers, 'Content-Length': size });
     if (req.method === 'HEAD') res.end();
     else createReadStream(file).pipe(res);
-  } catch {
-    res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }).end('Page not found');
+  } catch (error) {
+    if (error.code === 'ENOENT' || error.code === 'ENOTDIR') {
+      await sendNotFound(res);
+    } else {
+      console.error(error);
+      res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' }).end('Internal server error');
+    }
   }
 }).listen(port, '127.0.0.1', () => console.log('Local: http://127.0.0.1:' + port + base));

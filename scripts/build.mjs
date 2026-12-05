@@ -8,14 +8,16 @@ const root = fileURLToPath(new URL('..', import.meta.url));
 const source = join(root, 'src');
 const output = join(root, 'dist');
 const staging = output + '.build';
-const base = process.env.SITE_BASE || '/';
-if (!/^\/(?:[a-zA-Z0-9._-]+\/)*$/.test(base) || base.split('/').some((part) => part === '.' || part === '..')) {
+const rawBase = process.env.SITE_BASE || '/';
+if (!/^\/(?:[a-zA-Z0-9._-]+\/)*$/.test(rawBase) || rawBase.split('/').some((part) => part === '.' || part === '..')) {
   throw new Error('SITE_BASE must be / or a prefix such as /personal-site/');
 }
+const base = rawBase;
 const origin = process.env.SITE_ORIGIN ? new URL(process.env.SITE_ORIGIN).origin : '';
 const pages = new Map();
 const assets = new Set((await readdir(join(source, 'assets'), { recursive: true, withFileTypes: true }))
-  .filter((entry) => entry.isFile()).map((entry) => join(entry.parentPath, entry.name).slice(join(source, 'assets').length + 1)));
+  .filter((entry) => entry.isFile())
+  .map((entry) => join(entry.parentPath, entry.name).slice(join(source, 'assets').length + 1)));
 
 const url = (path = '') => base + path;
 function link(raw) {
@@ -34,6 +36,12 @@ function add(path, html) {
   if (pages.has(path)) throw new Error('Duplicate page: ' + path);
   pages.set(path, html);
 }
+const sortYear = (year) => {
+  const text = String(year || '');
+  if (/present|至今/i.test(text)) return 9999;
+  const years = text.match(/\d{4}/g);
+  return years ? Number(years.at(-1)) : 0;
+};
 
 const profile = JSON.parse(await readFile(join(root, 'content', 'profile.json'), 'utf8'));
 const projectDir = join(root, 'content', 'projects');
@@ -45,35 +53,69 @@ const rawProjects = await Promise.all(filenames.map(async (name) => {
     throw new Error(name + ': ' + error.message, { cause: error });
   }
 }));
+
+const yearPattern = /^\d{4}(?:[–-](?:\d{4}|present|至今))?$/i;
 const published = new Map();
 for (const { name, data, markdown } of rawProjects) {
   const match = name.match(/^([a-z0-9-]+)\.(zh|en)\.md$/);
   if (!match || !slugPattern.test(match[1])) throw new Error('Use <slug>.zh.md or <slug>.en.md: ' + name);
   if (data.draft != null && typeof data.draft !== 'boolean') throw new Error('draft must be true or false: ' + name);
   if (data.draft) continue;
-  if (typeof data.title !== 'string' || !data.title.trim() || typeof data.summary !== 'string' || !data.summary.trim()
-    || !Object.hasOwn(categories, data.category) || (data.year != null && !/^\d{4}(?:[–-]\d{4})?$/.test(data.year))
-    || (data.featured != null && (!Number.isInteger(data.featured) || data.featured < 1))) {
-    throw new Error('Check title, summary, category, year and featured rank in ' + name);
+  if (typeof data.title !== 'string' || !data.title.trim()
+    || typeof data.summary !== 'string' || !data.summary.trim()
+    || !Object.hasOwn(categories, data.category)
+    || (data.year != null && !yearPattern.test(String(data.year)))
+    || (data.featured != null && (!Number.isInteger(data.featured) || data.featured < 1))
+    || (data.coverFit != null && !['cover', 'contain'].includes(data.coverFit))) {
+    throw new Error('Check title, summary, category, year, featured and coverFit in ' + name);
   }
-  const [ , slug, lang ] = match;
+  const [, slug, lang] = match;
   try {
     const html = renderMarkdown(markdown, { asset, link, lang });
     const cover = data.cover ? asset(data.cover) : null;
-    if (cover && !data.coverAlt) throw new Error('A cover needs coverAlt');
+    if (cover && (typeof data.coverAlt !== 'string' || !data.coverAlt.trim())) {
+      throw new Error('A cover needs a non-empty coverAlt');
+    }
     if (!published.has(slug)) published.set(slug, {});
-    published.get(slug)[lang] = { ...data, slug, lang, cover, html };
+    published.get(slug)[lang] = {
+      ...data,
+      slug,
+      lang,
+      cover,
+      coverFit: data.coverFit || 'cover',
+      html,
+    };
   } catch (error) {
     throw new Error(name + ': ' + error.message, { cause: error });
   }
 }
 
+for (const [slug, record] of published) {
+  if (record.zh && record.en) {
+    if (record.zh.category !== record.en.category) {
+      throw new Error('Category mismatch between zh and en for ' + slug);
+    }
+    if ((record.zh.featured || null) !== (record.en.featured || null)) {
+      throw new Error('Featured rank mismatch between zh and en for ' + slug);
+    }
+    if (sortYear(record.zh.year) !== sortYear(record.en.year)) {
+      throw new Error('Year mismatch between zh and en for ' + slug);
+    }
+  }
+}
+
+const compareProjects = (a, b) =>
+  sortYear(b.year) - sortYear(a.year)
+  || (a.featured || 999) - (b.featured || 999)
+  || a.slug.localeCompare(b.slug, 'en');
+
+let zhTemplates;
 for (const lang of ['zh', 'en']) {
-  const projects = [...published.values()].map((record) => record[lang] || record.zh || record.en)
-    .sort((a, b) => Number(String(b.year || 0).slice(-4)) - Number(String(a.year || 0).slice(-4)) || a.title.localeCompare(b.title, lang));
+  const projects = [...published.values()].map((record) => record[lang] || record.zh || record.en).sort(compareProjects);
   const featured = projects.filter((item) => item.featured).sort((a, b) => a.featured - b.featured);
   const copy = profile[lang];
-  const template = templates({ lang, url, asset, link, origin, copy, contact: profile.contact });
+  const template = templates({ lang, url, asset, link, origin, copy, contact: profile.contact, openSource: profile.openSource || [] });
+  if (lang === 'zh') zhTemplates = template;
   const local = (path = '') => (lang === 'en' ? 'en/' : '') + path;
   add(local(), template.home(featured));
   add(local('projects/'), template.archive(projects));
@@ -104,6 +146,9 @@ await Promise.all([
   cp(join(source, 'site.css'), join(staging, 'site.css')),
   cp(join(source, 'site.js'), join(staging, 'site.js')),
   writeFile(join(staging, '.nojekyll'), ''),
+  writeFile(join(staging, '404.html'), zhTemplates.notFound()),
+  writeFile(join(staging, 'robots.txt'), 'User-agent: *\nAllow: /\n' +
+    (origin ? 'Sitemap: ' + origin + url('sitemap.xml') + '\n' : '')),
   ...[...pages].map(async ([path, html]) => {
     const target = join(staging, normalizePath(path));
     await mkdir(join(staging, path), { recursive: true });
