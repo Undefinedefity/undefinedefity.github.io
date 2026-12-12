@@ -3,7 +3,7 @@ title: "MDP3: Multimodal 3D Diffusion Policy"
 summary: "First-author IEEE Access (2026) paper adaptively fusing RGB semantics, 3D point-cloud geometry, and proprioception for 68.7% average success across 14 manipulation tasks."
 category: "research"
 year: 2026
-featured: 2
+featured: 3
 cover: "projects/mdp3/overview.webp"
 coverFit: "contain"
 coverAlt: "Architecture diagram of MDP3 multimodal perception fusion and diffusion policy action prediction"

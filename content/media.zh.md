@@ -19,6 +19,12 @@ summary: 写作笔记、公开课、3D 打印与校园表演。
 
 ```media
 type: embed
+src: https://www.bilibili.com/video/BV1WeCezFECV/
+title: Beni 炫舞 · 轮足机器人真机演示
+```
+
+```media
+type: embed
 src: https://www.bilibili.com/video/BV1Di4y1L7qX
 title: 3D 打印挤牙膏辅助器
 ```

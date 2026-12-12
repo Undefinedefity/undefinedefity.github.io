@@ -63,6 +63,7 @@ title: Hexapod carbon-fiber shin fabrication and robot hardware
 ## Projects
 
 - [Galaxea Open Robotics & Teleoperation Stack](/en/projects/galaxea-open-robotics/): A1Z-T teleoperation architecture, LEMO/G1Z/G1L/A1L motion control & sizing, and primary maintainer of 6 public repositories.
+- [Beni Dance](/en/projects/beni-dance/) turns taps into dance moves, lights, and sounds on a physical Beni robot or a simulated one in the browser.
 - [MDP3: Multimodal 3D Diffusion Policy](/en/projects/mdp3/): first-author *IEEE Access* (2026) paper achieving **68.7%** average success across 14 manipulation tasks (**+10.9 pp** over DP3).
 - [Nezha II: A Wheel-legged Robot](/en/projects/nezha/): mechanical iteration, LQR control, and hardware testing; Guangdong Challenge Cup Special Prize & National Second Prize.
 - [WheeledQuad: A Wheel-legged Quadruped](/en/projects/wheeledquad/): mechanical assembly, C++ EtherCAT low-level interface, and finite-state-machine control.

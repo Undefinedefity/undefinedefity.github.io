@@ -3,7 +3,7 @@ title: "哪吒 II · 轮腿混合机器人"
 summary: "在 CLEAR Lab 参与轮腿混合机器人的并联结构迭代、平面轮式倒立摆 LQR 平衡控制与实机验证，获广东“挑战杯”特等奖及全国二等奖。"
 category: "robotics"
 year: 2023
-featured: 3
+featured: 4
 cover: "projects/nezha/image-1.webp"
 coverAlt: "哪吒 II 轮腿混合机器人在工业场景中的渲染图"
 ---

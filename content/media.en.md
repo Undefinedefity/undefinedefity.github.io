@@ -19,6 +19,12 @@ summary: Articles, course materials, 3D printing, and campus performances.
 
 ```media
 type: embed
+src: https://www.bilibili.com/video/BV1WeCezFECV/
+title: Beni Dance on a physical robot
+```
+
+```media
+type: embed
 src: https://www.bilibili.com/video/BV1Di4y1L7qX
 title: Designing and 3D-printing a toothpaste squeezer
 ```
