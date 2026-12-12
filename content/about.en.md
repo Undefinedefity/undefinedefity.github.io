@@ -17,7 +17,6 @@ Mar 2026–present (full-time since June 2026), Shenzhen. See project overview: 
 - **LEMO bimanual control & vision modeling**: Added position-error integral compensation to MIT feedforward torque, cutting moving-segment joint tracking RMSE from **2.340° to 0.559°** and median command-to-feedback latency from **55 ms to 15 ms** (**−72.7%**); refined G1L end-stop braking and contact-holding control to suppress rebound, reducing open/close time from **200 ms to 90 ms** (**−55%**); built three-camera URDF extrinsics and live ROS 2 fisheye previews, and supported G0.5 / LeRobot real-robot inference bring-up.
 - **G1Z parallel two-finger gripper**: Iterated finger geometry, compliant structure, and anti-slip materials; validated **>50% higher grasp success** over the previous-generation G1 across **14 requirements and 22 test scenarios**, and designed a ribbed 3D-printed finger version to improve structural stiffness and testing turnaround.
 - **A1L dynamics & convex joint sizing**: Established full-workspace static and dynamic models via URDF inverse dynamics and applied a **convex optimization framework** to systematically size joint actuator modules, paired with an offline trajectory and torque analysis tool.
-- **Developer ecosystem & open-source maintenance**: Primary maintainer of 6 public GitHub repositories—the A1Z robotic arm SDK ([galaxea_a1z](https://github.com/userguide-galaxea/galaxea_a1z)), the A1Z-T teleoperation device SDK ([a1z-t](https://github.com/userguide-galaxea/a1z-t)), the fully open-source hardware & software teleoperation platform ([OpenA1Z-T](https://github.com/userguide-galaxea/OpenA1Z-T)), the LEMO bimanual platform ([galaxea_lemo](https://github.com/userguide-galaxea/galaxea_lemo)), robot description files ([robot_descriptions](https://github.com/userguide-galaxea/robot_descriptions)), and public structural CAD models ([CAD_files](https://github.com/userguide-galaxea/CAD_files)).
 
 ### Shenzhen Yidian Xingchen Technology · Co-founder & Statutory Supervisor
 
@@ -62,7 +61,7 @@ title: Hexapod carbon-fiber shin fabrication and robot hardware
 
 ## Projects
 
-- [Galaxea Open Robotics & Teleoperation Stack](/en/projects/galaxea-open-robotics/): A1Z-T teleoperation architecture, LEMO/G1Z/G1L/A1L motion control & sizing, and primary maintainer of 6 public repositories.
+- [Galaxea Open Robotics & Teleoperation Stack](/en/projects/galaxea-open-robotics/): A1Z-T teleoperation architecture, LEMO motion control, gripper design, and A1L joint sizing.
 - [Beni Dance](/en/projects/beni-dance/) turns taps into dance moves, lights, and sounds on a physical Beni robot or a simulated one in the browser.
 - [MDP3: Multimodal 3D Diffusion Policy](/en/projects/mdp3/): first-author *IEEE Access* (2026) paper achieving **68.7%** average success across 14 manipulation tasks (**+10.9 pp** over DP3).
 - [Nezha II: A Wheel-legged Robot](/en/projects/nezha/): mechanical iteration, LQR control, and hardware testing; Guangdong Challenge Cup Special Prize & National Second Prize.

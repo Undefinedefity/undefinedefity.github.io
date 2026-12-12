@@ -17,7 +17,6 @@ summary: 李岱峰 · 机器人研发工程师 · 深圳
 - **LEMO 双臂平台精细运控与视觉标定**：将位置误差积分补偿加入 MIT 前馈力矩，使运动段关节跟踪 RMSE 从 **2.340° 降至 0.559°**、指令到反馈延迟中位数从 **55 ms 降至 15 ms**（缩短 **72.7%**）；优化 G1L 夹爪末端制动与接触力矩保持控制，有效抑制闭合回弹，开合耗时由 **200 ms 缩短至 90 ms**（降幅 **55%**）；搭建三相机 URDF 与 ROS 2 实时鱼眼预览，参与 G0.5 / LeRobot 真机推理链路联调。
 - **G1Z 平行二指夹爪**：迭代夹指几何、柔顺结构与防滑材料，基于 **14 种需求、22 种场景**对比测试验证，较上一代 G1 夹取成功率提升超 **50%**；设计制作带加强筋结构的 3D 打印夹指版本，提升结构刚度与测试迭代效率。
 - **A1L 关节动力学与凸优化选型**：结合 URDF 与逆动力学建立全工作空间静力学与动力学模型，引入**凸优化方法**系统性完成各关节模组选型，并开发离线轨迹与力矩分析工具。
-- **开发者生态与开源维护**：担任 6 个公开 GitHub 仓库第一负责人——机械臂 A1Z 的 SDK（[galaxea_a1z](https://github.com/userguide-galaxea/galaxea_a1z)）、配套遥操作设备 A1Z-T 的 SDK（[a1z-t](https://github.com/userguide-galaxea/a1z-t)）、软硬件全开源同构遥操作方案（[OpenA1Z-T](https://github.com/userguide-galaxea/OpenA1Z-T)）、双臂平台 LEMO（[galaxea_lemo](https://github.com/userguide-galaxea/galaxea_lemo)）、机器人描述文件（[robot_descriptions](https://github.com/userguide-galaxea/robot_descriptions)）及公开结构模型（[CAD_files](https://github.com/userguide-galaxea/CAD_files)）。
 
 ### 深圳市亿点星辰科技有限公司 · 创业合伙人、监事
 
@@ -62,7 +61,7 @@ title: 六足机器人碳纤维小腿与整机硬件记录
 
 ## 科研与工程
 
-- [星海图开源机器人与遥操系统](/projects/galaxea-open-robotics/)：独立负责 A1Z-T 遥操方案，推进 LEMO、G1Z/G1L、A1L 运控与选型，第一负责 6 个公开机器人仓库。
+- [星海图开源机器人与遥操系统](/projects/galaxea-open-robotics/)：独立负责 A1Z-T 遥操方案，推进 LEMO、G1Z/G1L、A1L 运控与选型。
 - [Beni Dance · 机器人节奏游戏](/projects/beni-dance/)：将玩家的节拍输入转为轮足机器人的舞步、灯光和音效，支持浏览器 3D 仿真与真机联机。
 - [MDP3 · 多模态三维扩散策略](/projects/mdp3/)：IEEE Access 2026 第一作者论文，14 任务平均成功率 **68.7%**（较 DP3 提升 **10.9** 个百分点）。
 - [哪吒 II · 轮腿混合机器人](/projects/nezha/)：机械迭代、LQR 控制与实机测试，获广东“挑战杯”特等奖、全国二等奖。
