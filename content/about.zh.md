@@ -62,7 +62,6 @@ title: 六足机器人碳纤维小腿与整机硬件记录
 ## 科研与工程
 
 - [星海图开源机器人与遥操系统](/projects/galaxea-open-robotics/)：独立负责 A1Z-T 遥操方案，推进 LEMO、G1Z/G1L、A1L 运控与选型。
-- [Beni Dance · 机器人节奏游戏](/projects/beni-dance/)：将玩家的节拍输入转为轮足机器人的舞步、灯光和音效，支持浏览器 3D 仿真与真机联机。
 - [MDP3 · 多模态三维扩散策略](/projects/mdp3/)：IEEE Access 2026 第一作者论文，14 任务平均成功率 **68.7%**（较 DP3 提升 **10.9** 个百分点）。
 - [哪吒 II · 轮腿混合机器人](/projects/nezha/)：机械迭代、LQR 控制与实机测试，获广东“挑战杯”特等奖、全国二等奖。
 - [WheeledQuad · 轮腿混合四足机器人](/projects/wheeledquad/)：机械装配、C++ EtherCAT 底层接口及有限状态机控制。
