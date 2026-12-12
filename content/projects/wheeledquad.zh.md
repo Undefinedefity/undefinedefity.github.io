@@ -3,6 +3,7 @@ title: "WheeledQuad · 轮腿混合四足机器人"
 summary: "在 CLEAR Lab 负责整机装配与结构防护改进、C++ EtherCAT 底层驱动通信，以及基于有限状态机的起身站立与车式遥控验证。"
 category: "robotics"
 year: "2022–2023"
+featured: 4
 cover: "projects/wheeledquad/image-1.webp"
 coverFit: "contain"
 coverAlt: "WheeledQuad 轮腿混合四足机器人整机结构 CAD 渲染图"

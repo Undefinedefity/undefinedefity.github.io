@@ -3,6 +3,7 @@ title: "WheeledQuad: A Wheel-legged Quadruped"
 summary: "Mechanical assembly and drive protection, C++ EtherCAT low-level bus interface, and finite-state-machine standing and remote driving at CLEAR Lab."
 category: "robotics"
 year: "2022–2023"
+featured: 4
 cover: "projects/wheeledquad/image-1.webp"
 coverFit: "contain"
 coverAlt: "CAD rendering of the WheeledQuad wheel-legged quadruped robot"

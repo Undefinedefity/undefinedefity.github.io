@@ -3,7 +3,7 @@ title: "MDP3 · 多模态三维扩散策略"
 summary: "IEEE Access 2026 第一作者论文。通过门控多模态单元自适应融合 RGB 语义、三维点云几何与本体感知，14 个仿真操作任务平均成功率达 68.7%。"
 category: "research"
 year: 2026
-featured: 3
+featured: 2
 cover: "projects/mdp3/overview.webp"
 coverFit: "contain"
 coverAlt: "MDP3 多模态感知融合与扩散策略动作预测整体架构图"

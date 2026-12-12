@@ -3,7 +3,7 @@ title: "Nezha II: A Wheel-legged Robot"
 summary: "Parallel-linkage hardware iteration, planar wheeled inverted-pendulum LQR balance control, and field validation at CLEAR Lab; Guangdong Challenge Cup Special Prize & National Second Prize."
 category: "robotics"
 year: 2023
-featured: 4
+featured: 3
 cover: "projects/nezha/image-1.webp"
 coverAlt: "Rendering of the Nezha II wheel-legged robot in an industrial setting"
 ---
