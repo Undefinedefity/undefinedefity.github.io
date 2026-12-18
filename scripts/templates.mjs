@@ -45,7 +45,7 @@ export function templates({ lang, copy, contact, openSource = [], url, asset, li
     const meta = (name, data) => '<meta name="' + name + '" content="' + e(data) + '">';
     return '<!doctype html>\n<html lang="' + langCode(lang) + '"><head>' +
       '<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">' +
-      '<meta name="theme-color" content="#f3f6f1"><title>' + e(title) + '</title>' +
+      '<meta name="theme-color" content="#f7f7f4"><title>' + e(title) + '</title>' +
       meta('description', description) +
       tag('og:title', title) + tag('og:description', description) + tag('og:type', 'website') +
       meta('twitter:card', 'summary_large_image') + meta('twitter:title', title) + meta('twitter:description', description) +
@@ -62,7 +62,7 @@ export function templates({ lang, copy, contact, openSource = [], url, asset, li
       '</nav><a class="language" lang="' + langCode(other) + '" href="' + e(url((other === 'en' ? 'en/' : '') + path)) + '">' + e(copy.switch) + '</a>' +
       '</div></header><main id="main">' + body + '</main>' +
       '<footer class="site-footer"><div class="wrap footer-row"><div><a class="brand" href="' + e(href()) + '">' +
-      mark + '<span>' + e(copy.name) + '</span></a><div class="footer-detail">© ' + e(copy.fullName) + '</div></div>' +
+      mark + '<span>' + e(copy.name) + '</span></a><div class="footer-detail">' + e(copy.role) + ' · © ' + new Date().getFullYear() + ' ' + e(copy.fullName) + '</div></div>' +
       '<nav class="contact-links" aria-label="' + e(copy.contact) + '">' + contactLinks +
       '</nav></div></footer></body></html>\n';
   }
@@ -116,11 +116,11 @@ export function templates({ lang, copy, contact, openSource = [], url, asset, li
       '<div class="hero-actions"><a class="button primary" href="' + e(href('projects/')) + '">' + e(copy.viewProjects) +
       '</a><a class="button secondary" href="' + e(href('about/')) + '">' + e(copy.about) + '</a></div></div>' +
       '<figure class="hero-figure"><img src="' + e(heroImage) + '" alt="' + e(copy.hero.alt) + '" fetchpriority="high">' +
-      '<figcaption>' + e(copy.hero.caption) + '</figcaption></figure></section>' +
+      (copy.hero.caption ? '<figcaption>' + e(copy.hero.caption) + '</figcaption>' : '') + '</figure></section>' +
       highlightsStrip() +
       (featured.length ? '<section class="featured" aria-labelledby="featured"><div class="section-heading">' +
         '<h2 id="featured">' + e(copy.selected) + '</h2><a class="text-link" href="' +
-        e(href('projects/')) + '">' + e(copy.allProjects) + '</a></div><ul class="project-grid">' + featured.map(card).join('') +
+        e(href('projects/')) + '">' + e(copy.allProjects) + '</a></div><ul class="project-grid featured-grid">' + featured.map(card).join('') +
         '</ul></section>' : '') +
       openSourceSection() +
       '<section class="home-more"><div><h2>' + e(copy.media) + '</h2><p>' + e(copy.mediaDescription) + '</p></div>' +

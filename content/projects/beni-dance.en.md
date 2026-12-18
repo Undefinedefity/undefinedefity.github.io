@@ -3,7 +3,6 @@ title: "Beni Dance · A Robot Rhythm Game"
 summary: "Tap along on a phone or keyboard to make Beni dance. Play with a real robot or a 3D model in the browser."
 category: robotics
 year: 2026
-featured: 5
 cover: projects/beni-dance/hero-real-beni.jpg
 coverAlt: "A laptop showing the 3D stage beside the physical Beni robot"
 ---

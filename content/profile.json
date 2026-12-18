@@ -32,17 +32,9 @@
     "hero": {
       "kicker": "Daifeng Li",
       "description": "现于星海图从事机器人运动控制、遥操作与系统集成，也研究面向操作的机器人示范学习。这里收录我的机器人项目、论文研究与产品原型。",
-      "image": "hero.webp",
-      "alt": "哪吒轮足机器人渲染图",
-      "caption": "轮足机器人 · 南方科技大学 CLEAR Lab"
+      "image": "hero-portrait.webp",
+      "alt": "李岱峰在深圳山间的个人照片"
     },
-    "highlightsLabel": "核心背书",
-    "highlights": [
-      { "value": "200–205 Hz", "detail": "A1Z-T 单侧控制频率" },
-      { "value": "IEEE Access 2026", "detail": "一作 · MDP3" },
-      { "value": "3 项发明/实用专利", "detail": "2026 机械臂与遥操作" },
-      { "value": "SUSTech & CMU", "detail": "CLEAR Lab · Biorobotics" }
-    ],
     "openSourceTitle": "开源项目与论文直达",
     "openSourceDescription": "个人开源的 URDF 工具与 IEEE Access 第一作者论文。",
     "viewGitHub": "访问 GitHub 主页",
@@ -70,17 +62,9 @@
     "hero": {
       "kicker": "李岱峰",
       "description": "Robotics R&D engineer at Galaxea working on robot motion control, teleoperation, and system integration, with research in robot learning from demonstrations. This site collects my robotics projects, publications, and prototypes.",
-      "image": "hero.webp",
-      "alt": "Rendering of the Nezha wheel-legged robot",
-      "caption": "Wheel-legged robot · SUSTech CLEAR Lab"
+      "image": "hero-portrait.webp",
+      "alt": "Portrait of Daifeng Li on a hillside in Shenzhen"
     },
-    "highlightsLabel": "Key credentials",
-    "highlights": [
-      { "value": "200–205 Hz", "detail": "A1Z-T control per arm" },
-      { "value": "IEEE Access 2026", "detail": "First Author · MDP3" },
-      { "value": "3 Robotics Patents", "detail": "2026 · Arm & Teleoperation" },
-      { "value": "SUSTech & CMU", "detail": "CLEAR Lab · Biorobotics" }
-    ],
     "openSourceTitle": "Open Source & Publications",
     "openSourceDescription": "My open-source URDF tool and first-author paper in IEEE Access.",
     "viewGitHub": "GitHub profile",

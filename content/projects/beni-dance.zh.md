@@ -3,7 +3,6 @@ title: "Beni Dance · 轮足机器人节奏游戏"
 summary: "用键盘或手机踩点，让 Beni 随音乐起舞。可以连接真机，也可以在浏览器里用 3D 模型玩完整首歌。"
 category: robotics
 year: 2026
-featured: 5
 cover: projects/beni-dance/hero-real-beni.jpg
 coverAlt: "笔记本上的 Beni Dance 3D 舞台与旁边的 Beni 真机"
 ---
